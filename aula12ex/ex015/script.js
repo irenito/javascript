@@ -23,7 +23,7 @@ function Verificar(){
                 img.setAttribute('src', '')
             } else if (idade <50){
                 //Adulto
-                img.setAttribute('src', '')
+                img.setAttribute('src', 'foto-adulto-m.png')
             } else {
                 //idoso
                 img.setAttribute('src', '')
@@ -33,7 +33,7 @@ function Verificar(){
             genero = 'Mulher'
             if(idade >= 0 && idade <10){
                 //Criança
-                img.setAttribute('src', '')
+                img.setAttribute('src', 'foto-crianca-f.png')
             } else if(idade <21){
                 //Jovem
                 img.setAttribute('src', '')
