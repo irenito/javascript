@@ -20,3 +20,6 @@ footer{
     text-align: center;
     font-style: italic;
 }
+img#foto{
+    border-radius: 15%;
+}
