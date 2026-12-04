@@ -7,3 +7,5 @@ if(vel > 60){
 }
     console.log(`Dirija sempre com cinto de segurança.`)
 
+
+    
