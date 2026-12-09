@@ -1,0 +1,19 @@
+body{
+    background: rgba(216, 112, 147, 0.478);
+    font: normal 15pt arial;
+}
+header{
+    color: white;
+    text-align: center;
+}
+section{
+    background: white;
+    width: 550px;
+    margin: auto;
+    border-radius: 15px;
+    padding: 10px;
+}
+footer{
+    color: white;
+    text-align: center;
+}
