@@ -3,30 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Contador</title>
     <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
     <header>
-        <h1>Exercicios</h1>
+        <h1>Contador</h1>
     </header>
     <section>
-        <div>
-            <p><label for="numini">Número inicial</label>
-           <input type="number" name="numini" id="numini"></p>
+        <div id="dados">
+            <p><label for="txti">Início</label>
+           <input type="number" name="inicio" id="txti"></p>
 
-           <p><label for="numfi">Numero final</label>
-            <input type="number" name="numfi" id="numfi"></p>
+           <p><label for="txtf">Fim</label>
+            <input type="number" name="fim" id="txtf"></p>
 
            <p><label for="pas">Passo</label>
-           <input type="number" name="pas" id="pas"></p>
+           <input type="number" name="passo" id="txtp"></p>
 
-           <p><input type="button" value="Calcule" onclick="Calcule()"></p>
+           <p><input type="button" value="Contar" onclick="Contar()"></p>
         </div>
-        <div>
-            <label for="res">Resultado</label>
-            <input type="number" name="res" id="res">
-
+        <div id="res">
+            Preparando a contagem...
         </div>
     </section>
 
