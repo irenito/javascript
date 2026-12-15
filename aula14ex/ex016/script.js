@@ -1,5 +1,5 @@
 
-function Calcule(){
+function Contar(){
     let ini = document.getElementById('txti')
     let fim = document.getElementById('txtf')
     let passo = document.getElementById('txtp')
@@ -17,9 +17,26 @@ function Calcule(){
         }
         if (i <= f){
             //Contagem crescente
-            for(let c = i; c <= f; c + = p){
-                res.innerHTML += `${c} `
+            for(let c = i; c <= f; c += p){  
+                res.innerHTML += `${c} \u{1F449}` 
+
+            /*var c =i
+            while (c <= f){
+                c += p
+                res.innerHTML += `${c} \u{1F449}`*/
+            }
+        } else {
+            //Contagem regressiva
+            for(let c = i; c >= f; c -= p){
+                res.innerHTML += `${c} \u{1F449}`
+               
+                /* var c = i
+                do{
+                 c -= p   
+                res.innerHTML += `${c} \u{1F449}`
+                } while (c >= f) */
             }
         }
+        res.innerHTML += `\u{1F3C1}`
      }
-   
+}
